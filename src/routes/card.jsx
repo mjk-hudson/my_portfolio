@@ -11,7 +11,7 @@ import tabletIcon from '../assets/solar_tablet-outline.svg';
 import phoneIcon from '../assets/proicons_phone.svg';
 import ProjectDetails from "../routes/ProjectDetails.jsx";
 import "./card.css";
-import bledgerBoard from '../assets/bledger/mockups/iPhone-3q-view3.png';
+import bledgerBoard from '../assets/Bledger_board.png';
 import vibeSpaceHero from '../assets/vibespace/mockups/match-tablet-dark-full.png';
 import Bledger from './Bledger.jsx';
 import VibeSpace from './VibeSpace.jsx';
