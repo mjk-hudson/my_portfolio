@@ -4,6 +4,8 @@ import { AnimatePresence, motion } from "motion/react";
 import { useState } from 'react';
 import {ProjectData} from '../components/ProjectData.jsx';
 import BledgerHMW from '../assets/Bledger_How_might_we.png'
+import WeekInteraction from '../assets/bledger/animations/week_interaction.mp4'
+import YearInteraction from '../assets/bledger/animations/year_interaction.mp4'
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism';
 import BledgerHome from "../components/BledgerHome.jsx?raw";
@@ -125,6 +127,10 @@ export default function Bledger()
                         </p>
                         <img src={ProjectData.p1.define.wireframe1} alt="Bledger Wireframes" className='mt-6 w-full h-auto rounded-lg mb-10'/>
                         <img src={ProjectData.p1.define.wireframe2} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>
+                        <img src={ProjectData.p1.define.wireframe3} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>
+                        <img src={ProjectData.p1.define.wireframe4} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>
+                        <img src={ProjectData.p1.define.wireframe5} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>
+                        <img src={ProjectData.p1.define.wireframe6} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>                       
                     </div>
                 </div>        
 
@@ -136,14 +142,10 @@ export default function Bledger()
                     </p>
                     <img src={ProjectData.p1.ideate.iterationImage1} alt="Bledger Selected Concept" className='w-full h-auto rounded-lg mt-6 mb-10'/>
                     <img src={ProjectData.p1.ideate.iterationImage2} alt="Bledger Selected Concept" className='w-full h-auto rounded-lg mb-10'/>
-                    <img src={ProjectData.p1.ideate.iterationImage3} alt="Bledger Selected Concept" className='w-full h-auto rounded-lg mb-10'/>
-                    <img src={ProjectData.p1.ideate.iterationImage4} alt="Bledger Selected Concept" className='w-full h-auto rounded-lg mb-10'/>
                 </div>
 
                 {/*Final design*/}
                 <div classname='grid grid-cols-2 justify-center sm:grid-cols-2 '>
-                    <h2 className=" text-slate-500 text-base sm:text-lg mt-6">Final Design Direction:Light Mode/Dark Mode.
-                    </h2>
                     <div className='mt-8 grid gap-8 grid-cols-1 justify-center sm:grid-cols-2'>
                         <img src={ProjectData.p1.prototype.finalImage1} alt="Bledger Iteration Sketches" className='w-full h-auto rounded-lg mb-10 mt-4 mx-auto'/>
                         <img src={ProjectData.p1.prototype.finalImage2} alt="Bledger Iteration Sketches" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
@@ -195,25 +197,33 @@ export default function Bledger()
 
                 {/*Animations*/}
                 <div>
-                    <h2 className=" text-lg font-bold text-slate-500 mt-4">Animations                   
+                    <h2 className=" text-lg font-bold text-slate-500 mt-4">Main Interaction Patterns                  
                     </h2>
 
                     <div className="gap-12 grid grid-cols-2 justify-center sm:grid-cols-2">
-                        <img src={ProjectData.p1.prototype.prototypeImage1} alt="Bledger Prototype Iterations" className='w-full h-auto rounded-lg mb-10 mt-4'
-                        />
-                        <img src={ProjectData.p1.prototype.prototypeImage2} alt="Bledger Prototype Iterations" className='w-full h-auto rounded-lg mb-10'
-                        />
-                        <img src={ProjectData.p1.prototype.prototypeImage3} alt="Bledger Prototype Iterations" className='w-full h-auto rounded-lg mb-10'
-                        />
-                        <img src={ProjectData.p1.prototype.prototypeImage4} alt="Bledger Prototype Iterations" className='w-full h-auto rounded-lg mb-10'
-                        />
+                        <video
+                        src={WeekInteraction}
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        aria-label="Card motion animation"
+                        />                        
+                        <video
+                        src={YearInteraction}
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        aria-label="Card motion animation"
+                        />                        
                     </div>
 
                 </div>
 
-                {/*Mock-Up Images*/}
+                {/*Onboarding Images*/}
                 <div>
-                    <h2 className=" text-slate-500 font-semibold text-lg sm:text-xl mt-4">Mock-Up Images
+                    <h2 className=" text-slate-500 font-semibold text-lg sm:text-xl mt-4">Onboarding
                     </h2>
                     <p className="text-center text-slate-400 text-small sm:text-base">Finalized high-fidelity mockups, incorporating user feedback and accessibility standards, to create a polished and user-friendly interface. They include the home screen, insights, spending tracker and settings screens respectively.
                     </p>

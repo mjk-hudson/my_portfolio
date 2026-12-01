@@ -6,8 +6,12 @@ import BledgerHome from '../assets/bledger/Bledger-Home.png';
 import BledgerHomeDark from '../assets/bledger/Bledger-home-dark-mode.png';
 import BledgerHMW from '../assets/Bledger_How_might_we.png'
 
-import BLedgerWireframe1 from '../assets/bledger/bledger-wireframe1.png';
-import BledgerWireframe2 from '../assets/bledger/bledger-wireframe2.png';
+import BLedgerWireframe1 from '../assets/bledger/bledger_wire1.svg';
+import BledgerWireframe2 from '../assets/bledger/bledger_wire2.svg';
+import BledgerWireframe3 from '../assets/bledger/bledger_wire3.svg';
+import BledgerWireframe4 from '../assets/bledger/bledger_wire4.svg';
+import BledgerWireframe5 from '../assets/bledger/bledger_wire5.svg';
+import BledgerWireframe6 from '../assets/bledger/bledger_wire6.svg';
 import BledgerHomeFinal from '../assets/bledger/Bledger-home-final.png';
 import BledgerIA from '../assets/bledger/Bledger-info-arch.png';
 import BledgerInsights from '../assets/bledger/Bledger-Insights.png';
@@ -27,8 +31,8 @@ import BledgerIteration1 from '../assets/bledger/bledgeriteration1.png';
 import BledgerIteration2 from '../assets/bledger/bledgeriteration2.png';
 import BledgerIteration3 from '../assets/bledger/bledgeriteration3.png';
 import BledgerIteration4 from '../assets/bledger/bledgeriteration4.png';
-import BledgerHomeAnimation from '../assets/bledger/animations/homeanimated.gif';
-import BledgerTrackerDarkAnimated from '../assets/bledger/animations/trackerdarkanimated.gif';
+import BledgerHomeAnimation from '../assets/bledger/week_interaction.svg';
+import BledgerTrackerDarkAnimated from '../assets/bledger/year_interaction.svg';
 import BledgerInsightsAnimated from '../assets/bledger/animations/Insightsanimated.gif';
 import BledgerSettingsDarkAnimated from '../assets/bledger/animations/settingsdarkanimated.gif';
 
@@ -163,6 +167,10 @@ export const ProjectData = {
             userFlows:BledgerUserFlow,
             wireframe1: BLedgerWireframe1,
             wireframe2: BledgerWireframe2,
+            wireframe3: BledgerWireframe3,
+            wireframe4: BledgerWireframe4,
+            wireframe5: BledgerWireframe5,
+            wireframe6: BledgerWireframe6,
             defineSummary: 'By clearly defining the problem statement, hypothesis, design principles, and value proposition, I was able to establish a strong foundation for the design of Bledger. This structured approach ensured that every design decision was aligned with the core needs of the target users and the unique challenges they face in managing their finances as gig workers.'
 
         },
