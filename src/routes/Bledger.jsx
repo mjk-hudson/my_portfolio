@@ -129,8 +129,6 @@ export default function Bledger()
                         <img src={ProjectData.p1.define.wireframe2} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>
                         <img src={ProjectData.p1.define.wireframe3} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>
                         <img src={ProjectData.p1.define.wireframe4} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>
-                        <img src={ProjectData.p1.define.wireframe5} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>
-                        <img src={ProjectData.p1.define.wireframe6} alt="Bledger Wireframes" className='w-full h-auto rounded-lg mb-10'/>                       
                     </div>
                 </div>        
 
@@ -221,9 +219,9 @@ export default function Bledger()
 
                 </div>
 
-                {/*Onboarding Images*/}
+                {/*Final Images*/}
                 <div>
-                    <h2 className=" text-slate-500 font-semibold text-lg sm:text-xl mt-4">Onboarding
+                    <h2 className=" text-slate-500 font-semibold text-lg sm:text-xl mt-4">Final Iteration.
                     </h2>
                     <p className="text-center text-slate-400 text-small sm:text-base">Finalized high-fidelity mockups, incorporating user feedback and accessibility standards, to create a polished and user-friendly interface. They include the home screen, insights, spending tracker and settings screens respectively.
                     </p>
@@ -236,7 +234,39 @@ export default function Bledger()
                         <img src={ProjectData.p1.ideate.finalImage6} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
                         <img src={ProjectData.p1.ideate.finalImage7} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
                         <img src={ProjectData.p1.ideate.finalImage8} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                        <img src={ProjectData.p1.ideate.finalImage9} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                        <img src={ProjectData.p1.ideate.finalImage10} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                        <img src={ProjectData.p1.ideate.finalImage11} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
                     </div>
+                </div>
+            </div>
+            {/*Onboarding*/}
+            <div classname='gap-4'>
+                <h2 className=" text-slate-500 font-semibold text-lg sm:text-xl">Onboarding:
+                </h2>
+                <p className="text-center text-slate-400 text-small sm:text-base">Designed a seamless onboarding experience, guiding users through account setup, budget creation, and feature exploration, ensuring a smooth transition into the app's ecosystem.
+                </p>
+                <div className='grid gap-8 grid-cols-1 justify-center sm:grid-cols-2'>
+                    <img src={ProjectData.p1.ideate.onBoardingImage0} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage1} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage2} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage4} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage5} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage6} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage7} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage8} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage9} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage10} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage11} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage12} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage13} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage14} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage15} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage16} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage17} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage18} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage19} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.onBoardingImage20} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
                 </div>
             </div>
 

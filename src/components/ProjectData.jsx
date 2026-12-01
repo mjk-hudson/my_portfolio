@@ -36,23 +36,41 @@ import BledgerTrackerDarkAnimated from '../assets/bledger/year_interaction.svg';
 import BledgerInsightsAnimated from '../assets/bledger/animations/Insightsanimated.gif';
 import BledgerSettingsDarkAnimated from '../assets/bledger/animations/settingsdarkanimated.gif';
 
+//Onboarding Screens
+import yearco from '../assets/bledger/onboarding/Year.svg';
+import home1 from '../assets/bledger/onboarding/home_mock1.svg';
+import home2 from '../assets/bledger/onboarding/home_mock2.svg';
+import home4 from '../assets/bledger/onboarding/home_mock4.svg';
+import home5 from '../assets/bledger/onboarding/home_mock5.svg';
+import home6 from '../assets/bledger/onboarding/home_mock6.svg';
+import week1 from '../assets/bledger/onboarding/week1.svg';
+import week2 from '../assets/bledger/onboarding/week2.svg';
+import week3 from '../assets/bledger/onboarding/week3.svg';
+import budgetdetails1 from '../assets/bledger/onboarding/budget_details1.svg';
+import budgetdetails2 from '../assets/bledger/onboarding/budget_details2.svg';
+import budgetdetails3 from '../assets/bledger/onboarding/budget_details3.svg';
+import profile1 from '../assets/bledger/onboarding/profile1.svg';
+import profile2 from '../assets/bledger/onboarding/profile2.svg';
+import profile3 from '../assets/bledger/onboarding/profile3.svg';
+import profile4 from '../assets/bledger/onboarding/profile4.svg';
+import insights1 from '../assets/bledger/onboarding/insights1.svg';
+import insights2 from '../assets/bledger/onboarding/insights2.svg';
+import insights3 from '../assets/bledger/onboarding/insights3.svg';
+import insights4 from '../assets/bledger/onboarding/insights4.svg';
+import insights5 from '../assets/bledger/onboarding/insights5.svg';
+
 //Bledger Mock-ups
-import BledgerHomeDMock from '../assets/bledger/mockups/iPhone-3q-view1.png'; 
-import BledgerInsightsMock from '../assets/bledger/mockups/iPhone-3q-view2.png';
-import BledgerTrackerMock from '../assets/bledger/mockups/iPhone-3q-view3.png';
-import BledgerHomeMockFull from '../assets/bledger/mockups/iPhone-gray.png';
-import BledgerTrackerMockFull from '../assets/bledger/mockups/iPhone-gray-1.png';
-import BledgerInsightsMockFull from '../assets/bledger/mockups/iPhone-gray-2.png';
-import BledgerSettingsMockFull from '../assets/bledger/mockups/iPhone-gray-3.png';
-import BledgerSettings3QDark from '../assets/bledger/mockups/iPhone-gray-3Q.png';
-import BledgerHome2QLight from '../assets/bledger/mockups/iPhone-gray-3q1.png';
-import BledgerTracker3QDark from '../assets/bledger/mockups/iPhone-gray-3q4.png';
-import BledgerSettings3QLight from '../assets/bledger/mockups/iPhone-gray-3q5.png';
-import BledgerInsights3QDark from '../assets/bledger/mockups/iPhone-gray-3q-view.png';
-import BledgerHomeDarkFull from '../assets/bledger/mockups/iPhone-gray-4.png';
-import BledgertrackerDarkFull from '../assets/bledger/mockups/iPhone-gray5.png';
-import BledgerInsightsDarkFull from '../assets/bledger/mockups/iPhone-gray-6.png';
-import BledgerSettingsDarkFull from '../assets/bledger/mockups/iPhone-gray-7.png';
+import week from '../assets/bledger/week.svg'; 
+import Month from '../assets/bledger/month.svg';
+import Insights from '../assets/bledger/insights.svg';
+import WeekHalf from '../assets/bledger/week_half.svg';
+import home from '../assets/bledger/home.svg';
+import Profile from '../assets/bledger/profile.svg';
+import BudgetDetails from '../assets/bledger/budget_details.svg';
+import Year from '../assets/bledger/Year.svg';
+import WeekFull from '../assets/bledger/week_full.svg';
+import InsightsRed from '../assets/bledger/insights_red.svg';
+import InsightsGreen from '../assets/bledger/insights_green.svg';
 
 //vibespace Design Images
 import LobbyDesktopDark from '../assets/vibespace/lobby-desktopdarkmode.png';
@@ -187,14 +205,39 @@ export const ProjectData = {
             iterationImage3:BledgerIteration3,
             iterationImage4:BledgerIteration4,
             iterationDescription: 'Based on feedback from initial prototypes, I iterated on the design to enhance usability and address any identified issues. This iterative process involved refining the user interface, improving the AI recommendations, and ensuring that the gamification elements were engaging and effective in encouraging better financial habits.',
-            finalImage1:BledgerHome2QLight,
-            finalImage2:BledgerHomeDMock,
-            finalImage3:BledgerInsightsMock,
-            finalImage4:BledgerInsights3QDark,
-            finalImage5:BledgerTrackerMock,
-            finalImage6:BledgerTracker3QDark,
-            finalImage7:BledgerSettings3QLight,
-            finalImage8:BledgerSettings3QDark,
+            finalImage1:home,
+            finalImage2:week,
+            finalImage3:Month,
+            finalImage4:Year,
+            finalImage5:Insights,
+            finalImage6:Profile,
+            finalImage7:BudgetDetails,
+            finalImage8:WeekHalf,
+            finalImage9:WeekFull,
+            finalImage10:InsightsGreen,
+            finalImage11:InsightsRed,
+
+            onBoardingImage0:yearco,
+            onBoardingImage1:home1,
+            onBoardingImage2:home2,
+            onBoardingImage4:home4,
+            onBoardingImage5:home5,
+            onBoardingImage6:home6,
+            onBoardingImage7:week1,
+            onBoardingImage8:week2,
+            onBoardingImage9:week3,
+            onBoardingImage10:budgetdetails1,
+            onBoardingImage11:budgetdetails2,
+            onBoardingImage12:budgetdetails3,
+            onBoardingImage13:profile1,
+            onBoardingImage14:profile2,
+            onBoardingImage15:profile3,
+            onBoardingImage16:profile4,
+            onBoardingImage17:insights1,
+            onBoardingImage18:insights2,
+            onBoardingImage19:insights3,
+            onBoardingImage20:insights4,
+            onBoardingImage21:insights5,
         },
         prototype:
         {
@@ -221,6 +264,7 @@ export const ProjectData = {
             conclusion:'Through the design and testing of Bledger, I was able to create a budgeting app that effectively addresses the unique financial challenges faced by gig workers. The app\'s predictive AI capabilities, agentic automation features, and user-centric design have the potential to significantly improve financial management for its users, helping them to save money, avoid overspending, and achieve their financial goals with greater ease and confidence.'
         },
     },
+
     p2:{
         intro:
         {
@@ -332,3 +376,6 @@ export const ProjectData = {
         },
     },
 };
+    
+
+
