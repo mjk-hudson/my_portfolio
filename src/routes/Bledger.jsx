@@ -236,7 +236,7 @@ export default function Bledger()
                         <img src={ProjectData.p1.ideate.finalImage8} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
                         <img src={ProjectData.p1.ideate.finalImage9} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
                         <img src={ProjectData.p1.ideate.finalImage10} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
-                        <img src={ProjectData.p1.ideate.finalImage11} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                        <img src={ProjectData.p1.ideate.finalImage11} alt="Bledger Final Prototype" className='w-full h-auto rounded-lg mb-10  mx-auto'onClick={() => window.open(ProjectData.p1.ideate.finalImage11, '_blank', 'noopener,noreferrer')}/>
                     </div>
                 </div>
             </div>
@@ -267,6 +267,19 @@ export default function Bledger()
                     <img src={ProjectData.p1.ideate.onBoardingImage18} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
                     <img src={ProjectData.p1.ideate.onBoardingImage19} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
                     <img src={ProjectData.p1.ideate.onBoardingImage20} alt="Bledger Onboarding" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                </div>
+            </div>
+
+            {/*Design System and Documentation Specs*/}
+            <div classname='gap-4'>
+                <h2 className=" text-slate-500 font-semibold text-lg sm:text-xl">Design System and Documentation Specs:
+                </h2>
+                <p className="text-center text-slate-400 text-small sm:text-base">Developed a comprehensive design system, including typography, color palettes, iconography, and component libraries and engineering specs for developer handoff to ensure consistency and scalability across the application.
+                </p>
+                <div className='grid gap-8 grid-cols-1 justify-center sm:grid-cols-2'>
+                    <img src={ProjectData.p1.ideate.designSystemImage1} alt="Bledger Design System" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.designSystemImage2} alt="Bledger Design System" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                    <img src={ProjectData.p1.ideate.designSystemImage3} alt="Bledger Design System" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
                 </div>
             </div>
 
