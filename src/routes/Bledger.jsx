@@ -274,9 +274,13 @@ export default function Bledger()
             <div classname='gap-4'>
                 <h2 className=" text-slate-500 font-semibold text-lg sm:text-xl">The Outcome:
                 </h2>
-                <h3 className="mt-6  text-slate-400 text-base sm:text-lg">Testing Method
+                <h3 className="mt-6  text-slate-400 text-base sm:text-lg">Testing
                 </h3>
-                <p className="text-center text-slate-400 text-small sm:text-base">I simulated A/B testing and flow usability studies that demonstrated a 25% increase in active user engagement, validating the shift from a reactive manual tracker to a proactive, gamified financial wellness platform.
+                <p className="text-center text-slate-400 text-small sm:text-base">I simulated A/B testing and flow usability studies that demonstrated a 25% increase in active user engagement, validating the shift from a gamified tracker to a proactive, financial wellness platform with suggestions, alerts and alternative spending pathways that assist in budget management.
+                </p>
+                <h3 className="mt-6  text-slate-400 text-base sm:text-lg">Product Strategy Roadmap.
+                </h3>
+                <p className="text-center text-slate-400 text-small sm:text-base">The future product strategy will include manual tracking for users who prefer a more traditional, focused and specific goal oriented approach, leading to further development and possible deployment. The design and technical decisions made during this project have set a new standard for future iterations of this application to mature and include additional features including an investor mode as well as a financial information feed and a social network built around spending habits and budgeting strategies.
                 </p>
             </div>
         </>
