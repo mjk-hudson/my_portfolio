@@ -72,6 +72,12 @@ import WeekFull from '../assets/bledger/week_full.svg';
 import InsightsRed from '../assets/bledger/insights_red.svg';
 import InsightsGreen from '../assets/bledger/insights_green.svg';
 
+//Design System Images and specs
+import designSystemImage1 from '../assets/bledger/Component_specs/calendar.svg';
+import designSystemImage2 from '../assets/bledger/Component_specs/spent_range.svg';
+import designSystemImage3 from '../assets/bledger/Component_specs/spent_rangechart.svg';
+import designSystemImage4 from '../assets/bledger/Component_specs/transaction_cell.svg';
+
 //vibespace Design Images
 import LobbyDesktopDark from '../assets/vibespace/lobby-desktopdarkmode.png';
 import LobbyDesktopLight from '../assets/vibespace/lobby-desktop.png';
@@ -251,7 +257,12 @@ export const ProjectData = {
             finalImage2: BledgerSettingsFinal,
             finalImage3: BledgerInsightsFinal,
             finalImage4: BledgerTrackerFinal,
+
             //include gifs for each screen to show micro-interactions and transitions
+            designSystemImage1:designSystemImage1,
+            designSystemImage2:designSystemImage2, 
+            designSystemImage3:designSystemImage3,
+            designSystemImage4:designSystemImage4,
         },
         test:
         { 

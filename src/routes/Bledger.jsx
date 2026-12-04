@@ -274,12 +274,13 @@ export default function Bledger()
             <div classname='gap-4'>
                 <h2 className=" text-slate-500 font-semibold text-lg sm:text-xl">Design System and Documentation Specs:
                 </h2>
-                <p className="text-center text-slate-400 text-small sm:text-base">Developed a comprehensive design system, including typography, color palettes, iconography, and component libraries and engineering specs for developer handoff to ensure consistency and scalability across the application.
+                <p className="text-center text-slate-400 text-small sm:text-base">Here are 4 example component specs developed as part of the design system, which include typography, color palettes, iconography, and engineering specs for developer handoff to ensure consistency and scalability across the application. Tap or click each image to view the full size version in a new tab.
                 </p>
-                <div className='grid gap-8 grid-cols-1 justify-center sm:grid-cols-2'>
-                    <img src={ProjectData.p1.ideate.designSystemImage1} alt="Bledger Design System" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
-                    <img src={ProjectData.p1.ideate.designSystemImage2} alt="Bledger Design System" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
-                    <img src={ProjectData.p1.ideate.designSystemImage3} alt="Bledger Design System" className='w-full h-auto rounded-lg mb-10 mx-auto'/>
+                <div className='grid grid-cols-2 grid-rows-2 gap-4 justify-center'>
+                    <img src={ProjectData.p1.prototype.designSystemImage1} alt="Bledger Design System" className='w-full aspect-square object-contain rounded-lg mb-10 mx-auto'onClick={() => window.open(ProjectData.p1.prototype.designSystemImage1, '_blank', 'noopener,noreferrer')}/>
+                    <img src={ProjectData.p1.prototype.designSystemImage2} alt="Bledger Design System" className='w-full aspect-square object-contain rounded-lg mb-10 mx-auto'onClick={() => window.open(ProjectData.p1.prototype.designSystemImage2, '_blank', 'noopener,noreferrer')}/>
+                    <img src={ProjectData.p1.prototype.designSystemImage3} alt="Bledger Design System" className='w-full aspect-square object-contain rounded-lg mb-10 mx-auto'onClick={() => window.open(ProjectData.p1.prototype.designSystemImage3, '_blank', 'noopener,noreferrer')}/>
+                    <img src={ProjectData.p1.prototype.designSystemImage4} alt="Bledger Design System" className='w-full aspect-square object-contain rounded-lg mb-10 mx-auto'onClick={() => window.open(ProjectData.p1.prototype.designSystemImage4, '_blank', 'noopener,noreferrer')}/>
                 </div>
             </div>
 
