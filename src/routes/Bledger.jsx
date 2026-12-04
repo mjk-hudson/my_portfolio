@@ -288,10 +288,26 @@ export default function Bledger()
             <div classname='gap-4'>
                 <h2 className=" text-slate-500 font-semibold text-lg sm:text-xl">The Outcome:
                 </h2>
-                <h3 className="mt-6  text-slate-400 text-base sm:text-lg">Testing
+                <h3 className="mt-6  text-slate-400 text-base sm:text-lg">Prototyping & Testing
                 </h3>
-                <p className="text-center text-slate-400 text-small sm:text-base">I simulated A/B testing and flow usability studies that demonstrated a 25% increase in active user engagement, validating the shift from a gamified tracker to a proactive, financial wellness platform with suggestions, alerts and alternative spending pathways that assist in budget management.
-                </p>
+                    <p className="text-center text-slate-400 text-small sm:text-base">I simulated A/B testing and flow usability studies that demonstrated a 25% increase in active user engagement, validating the shift from a gamified tracker to a proactive, financial wellness platform with suggestions, alerts and alternative spending pathways that assist in budget management.
+                    </p>
+
+            {/*Prototype Deployment*/}
+                <h3 className="mt-6  text-slate-400 text-base sm:text-lg">Prototype Deployment
+                </h3>
+                    <p className="text-center text-slate-400 text-small sm:text-base">I deployed a link of an MVP prototype to a live environment, allowing for real-world testing and feedback collection. This deployment facilitated user engagement and provided valuable insights into user behavior, informing future iterations of the application.
+                    </p>
+               <div className="w-full aspect-video rounded-lg overflow-hidden border">
+                    <iframe
+                        src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FsmnonJqzkggBNJTfqezDIM%2Fbledger%3Fnode-id%3D730-1773%26viewport%3D184%252C299%252C0.15%26t%3DDHKDkgwHNtRrZ2M4-1%26scaling%3Dmin-zoom%26content-scaling%3Dfixed%26starting-point-node-id%3D730%253A1773%26page-id%3D384%253A82"
+                        title="Bledger MVP Prototype"
+                        className="w-full h-full"
+                        allowFullScreen
+                    />
+                </div>
+
+                {/*Future Product Strategy*/}
                 <h3 className="mt-6  text-slate-400 text-base sm:text-lg">Product Strategy Roadmap.
                 </h3>
                 <p className="text-center text-slate-400 text-small sm:text-base">The future product strategy will include manual tracking for users who prefer a more traditional, focused and specific goal oriented approach, leading to further development and possible deployment. The design and technical decisions made during this project have set a new standard for future iterations of this application to mature and include additional features including an investor mode as well as a financial information feed and a social network built around spending habits and budgeting strategies.
